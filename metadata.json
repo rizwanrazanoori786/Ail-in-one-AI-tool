@@ -1,0 +1,7 @@
+{
+  "name": "Iqra Digital AI",
+  "description": "A premium, Material You inspired AI Tools Generator featuring Islamic Assistant, Image Generation, and productivity tools. Built with a mobile-first PWA architecture.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
